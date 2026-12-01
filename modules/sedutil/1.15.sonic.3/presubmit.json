@@ -1,0 +1,24 @@
+{
+  "architectures": [
+    "amd64"
+  ],
+  "generated_module_overlay": true,
+  "consumer_deps": [
+    {
+      "name": "sonic-build-infra",
+      "version": "0.0.46-be56281eb6c0a868f663ca0167e12c95d014e108",
+      "repo_name": "sonic_build_infra"
+    }
+  ],
+  "platforms": {
+    "amd64": "@sonic_build_infra//platforms:x86_64_trixie"
+  },
+  "build_targets": [
+    "@sedutil//:sedutil.runtime",
+    "@sedutil//:sedutil.control",
+    "@sedutil//:sedutil.runtime_metadata"
+  ],
+  "test_targets": [
+    "@sedutil//:installation_test"
+  ]
+}
