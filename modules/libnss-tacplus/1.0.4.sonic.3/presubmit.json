@@ -1,0 +1,26 @@
+{
+  "architectures": [
+    "amd64"
+  ],
+  "generated_module_overlay": true,
+  "consumer_deps": [
+    {
+      "name": "sonic-build-infra",
+      "version": "0.0.46-be56281eb6c0a868f663ca0167e12c95d014e108",
+      "repo_name": "sonic_build_infra"
+    }
+  ],
+  "platforms": {
+    "amd64": "@sonic_build_infra//platforms:x86_64_trixie"
+  },
+  "build_targets": [
+    "@libnss-tacplus//:libnss-tacplus.runtime",
+    "@libnss-tacplus//:libnss-tacplus.control",
+    "@libnss-tacplus//:compiled",
+    "@libnss-tacplus//:runtime_metadata",
+    "@libnss-tacplus//:libnss-tacplus.runtime.debug_symbols"
+  ],
+  "test_targets": [
+    "@libnss-tacplus//:installation_test"
+  ]
+}
