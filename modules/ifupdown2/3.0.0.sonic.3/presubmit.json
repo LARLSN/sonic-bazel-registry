@@ -1,0 +1,24 @@
+{
+  "generated_module_overlay": true,
+  "architectures": [
+    "amd64"
+  ],
+  "consumer_deps": [
+    {
+      "name": "sonic-build-infra",
+      "version": "0.0.46-be56281eb6c0a868f663ca0167e12c95d014e108",
+      "repo_name": "sonic_build_infra"
+    }
+  ],
+  "platforms": {
+    "amd64": "@sonic_build_infra//platforms:x86_64_trixie"
+  },
+  "build_targets": [
+    "@ifupdown2//:ifupdown2.runtime",
+    "@ifupdown2//:ifupdown2.runtime_metadata",
+    "@ifupdown2//:ifupdown2.control"
+  ],
+  "test_targets": [
+    "@ifupdown2//:runtime_test"
+  ]
+}
