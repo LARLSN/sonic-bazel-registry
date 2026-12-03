@@ -1,0 +1,11 @@
+--- a/MODULE.bazel
++++ b/MODULE.bazel
+@@ -1,7 +1,7 @@
+ # Keep bazel_compatibility in sync with sonic-buildimage's .bazelversion.
+ module(
+     name = "sonic-swss-common",
+-    version = "0.0.9",
++    version = "0.0.9-3caa533cb5c66366cf63949204dcdb0b1edfcf96",
+     bazel_compatibility = [
+         ">=8.5.1",
+         "<=8.5.1",

@@ -1,0 +1,9 @@
+{
+  "url": "https://github.com/sonic-net/sonic-swss-common/archive/3caa533cb5c66366cf63949204dcdb0b1edfcf96.tar.gz",
+  "strip_prefix": "sonic-swss-common-3caa533cb5c66366cf63949204dcdb0b1edfcf96",
+  "integrity": "sha256-krgzDA0zTE0MAnrJUwGugYcigi8QsoJEKGqG+055/vo=",
+  "patches": {
+    "0001-module-version.patch": "sha256-e44nWKuR8sc8XevKBQHrgf3dP9ZrJiMIb2xBK4yKqd4="
+  },
+  "patch_strip": 1
+}
