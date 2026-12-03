@@ -5,7 +5,7 @@
  module(
      name = "sonic-swss-common",
 -    version = "0.0.9",
-+    version = "0.0.9-d8d59ad0ccf9e802ec574354e73315877d29dcc2",
++    version = "0.0.9-3caa533cb5c66366cf63949204dcdb0b1edfcf96",
      bazel_compatibility = [
          ">=8.5.1",
          "<=8.5.1",
