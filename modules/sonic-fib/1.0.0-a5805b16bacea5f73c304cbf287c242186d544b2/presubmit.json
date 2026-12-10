@@ -37,6 +37,5 @@
     "@sonic-fib//:tests",
     "@sonic-fib//:public_c_api_test"
   ],
-  "generated_module_overlay": true,
-  "forbid_deb_outputs": true
+  "generated_module_overlay": true
 }
