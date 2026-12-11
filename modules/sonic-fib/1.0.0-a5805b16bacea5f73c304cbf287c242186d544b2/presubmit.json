@@ -27,7 +27,7 @@
     "arm64": "@sonic_build_infra//platforms:aarch64_trixie"
   },
   "build_targets": [
-    "@sonic-fib//:nexthopgroup",
+    "@sonic-fib//:shared",
     "@sonic-fib//:runtime",
     "@sonic-fib//:runtime.debug_symbols",
     "@sonic-fib//:development",
